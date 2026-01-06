@@ -1,0 +1,350 @@
+/*div{
+    height: 100px;
+    width: 200px;
+    border-width: 5px;
+    border-color:black;
+    border-style: solid;
+    background-color: red;
+    border-radius: 10px;
+    padding: 50px;
+    text-align: center;
+    margin: 50px;
+}
+h1{
+    height: 50px;
+    width: 150px;
+    border:2px solid red;
+    background-color: aqua;
+    text-align: center;
+    padding-left: 500px;
+    border-radius: 50px;
+}*/
+/**{
+    padding: 0;
+    margin: 0;
+}*/
+/*#navbaar{
+    color: white;
+    height: 60px;
+    background-color: black;
+    font-size: 25px ;
+}
+#logo{
+    color: #f08804;
+}
+button{
+    background-color:#f08804;
+}
+a{
+    margin-right: 200px;
+}
+/*div{
+    height: 50px;
+    width: 50px;
+}
+#one{
+    background-color: rgba(0,152,0,50);
+}
+#two{
+    background-color: rgba(0,0,150,50);
+}
+#three{
+    background-color: rgba(150,0,0,50);
+}*/
+/*#navbar{
+    height: 100px;
+    text-align: center;
+    background-color: aqua;
+    padding-bottom: 50px;
+}
+div{
+    height: 150px;
+    width: 150px;
+    background-color: red;
+}
+footer{
+    text-align: center;
+    color: white;
+    height: 50px;
+    background-color: red;
+}*/
+/*/#navbar{
+    background-color: black;
+    height: 60px;
+    color:white;
+    font-size: 25px;
+    text-transform: capitalize;
+    margin-right: 200px;
+}
+button{
+     background-color: blue;
+}
+a{
+    margin-right: 200px;
+}
+#logo{
+    color:brown
+}
+#one{
+    color: black;
+    height: 100px;
+    background-color: red;
+}
+footer{
+    background-color: rgb(3, 3, 251);
+    color:wheat;
+    text-align: center;
+}
+#two{
+    border: 5px solid blue;
+    background-color: rgba(25,255,3,0.5);
+    text-align: center;
+    height: 50px;
+}
+div{
+    height: 100;
+}
+#three{
+    height: 60px;
+}*/
+/*#box{
+    height:100px;
+    width: 100px;
+    background-color: black;
+    color: white;
+}
+#box1{
+    height:100px;
+    width: 1em;
+    background-color: red;
+    color: white;
+}*/
+/*#box{
+    height: 100px;
+    width: 200px;
+    background-color: green;
+    font-size: 10px;
+}
+#box1{
+    height: 50vh;
+    background-color: yellow;
+    font-size: 2em;
+    width: 5Rem;
+    margin-left: 10%;
+}*/
+/*#box1{
+    position: static;
+    background-color: rgb(255 0 0);
+}
+#box2{
+    position: relative;
+    top: 20px;
+    left: 10px;
+    background-color: blue;
+    z-index: 1;
+}
+#box3{
+    position: absolute ;
+    top: 500px;
+    left: 200px;
+    background-color: blueviolet;
+}
+#box4{
+    position: fixed;
+    top: 50px;
+    background-color: rgb( 0 250 2);
+    z-index: -3;
+}*/
+/*div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+    background-color: aqua;
+}
+#box1{
+    background-image: url("raj.jpg");
+    background-size: cover;
+}*/
+/*h1{
+    background-color: red;
+    text-align: center;
+}
+div{
+    color: white;
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    background-image: url("raj.jpg");
+    background-size: cover;
+    position: fixed;
+    right: 0px;
+    top: 50px;
+}*/
+/*body{
+    text-align: center;
+}
+div{
+    height: 100px;
+    width: 50px;
+    display: inline-block;
+    border: 2px solid black;
+}
+#container{
+    width: 800px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    /*flex-wrap: wrap;*/
+    /*align-items: flex-start;
+}*/
+/*#box1{
+    background-color: aqua;
+    flex-grow: 2;
+}
+#box2{
+    background-color: pink;
+    height:200px ;
+    /*align-self: flex-end;*/
+    /*flex-grow: 1;
+}
+#box3{
+    background-color: darkkhaki;
+    height: 75px;
+}
+#box4{
+    background-color: indianred;
+}
+#box5{
+    background-color: slateblue;
+}*/
+/*#navbaar{
+    background-color: pink;
+}
+a{
+    font-family: cursive;
+    color: red;
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+    display: inline;
+}
+.navbar{
+    display: flex;
+    justify-content:space-evenly ;
+}
+#one{
+    height: 500px;
+    width: 500px;
+    background-color: red;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+#two{
+    height: 250px;
+    width: 250px;
+    background-color: orange;
+}*/
+/*div{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+/*@media(width:600px) {
+    div{
+        background-color: blue;
+    }
+    
+}*/
+/*@media (min-width:500px){
+    div{
+        background-color: black;
+    }
+}*/
+/*@media (min-width:400px)and(max-width:00px){
+    div{
+        background-color: pink;
+    }
+}*/
+/*div{
+    background-color:yellow;
+    height: 100px;
+    width: 100px;
+}
+@media (max-width:300px){
+    div{
+        background-color: green;
+    }
+}
+@media (min-width:300px) and (max-width:400px){
+    div{
+        background-color: pink;
+    }
+}
+@media (min-width:400px) and (max-width:600px){
+    div{
+        background-color: red;
+    }
+}
+@media (min-width:600px){
+    div{
+        background-color: blue;
+    }
+}*/
+/*div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    position:absolute;
+    top: 400px;
+    left:800px;
+    /*animation-name: colorAnimation;
+    animation-duration: 0.1s;
+    /*animation-timing-function: ease-in;*/
+    /*animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;*/
+    /*animation: colorAnimation 2s ease-in 0s infinite alternate;
+
+}
+@keyframes colorAnimation {
+    0%{
+        left: 0px;
+        background-color: aqua;
+}
+50%{
+    background-color: blue;
+}
+    100%{ 
+        left: 800px;
+        background-color: red;
+    }
+    
+}
+div:hover{
+}*/
+/*.loader{
+    position: absolute;
+    left: 800px;
+    bottom: 50%;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 20px solid #ffe66d;
+    border-left: 20px solid #4ecdc4;
+    animation: mycolor 2s linear infinite normal;
+}
+@keyframes mycolor {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg)
+    }
+    
+}*/
